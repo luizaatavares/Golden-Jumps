@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Jumps — Aventura da Naná 🐕</title>
+    
+    <!-- Ícone da Nanã -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="site-container">
+        <div class="game-wrapper">
+
+            <!-- Cabeçalho -->
+            <div class="game-header">
+                <div class="game-title"></div>
+                    <h1>GOLDEN JUMPS</h1>
+                    <span class="paw-icon">🐾</span>
+                </div>
+            </div>
+
+            <!-- Painel do jogo -->
+            <div class="painel">
+                <div class="vidas-container" id="vidasDisplay">
+                    <span class="osso">🦴</span>
+                    <span class="osso">🦴</span>
+                    <span class="osso">🦴</span>
+                    <span class="osso">🦴</span>
+                    <span class="osso">🦴</span>
+                </div>
+                <div class="info-container">
+                    <div class="contador-itens">
+                        <span>🍖</span>
+                        <span id="contadorItens">0</span>
+                        <span>/3</span>
+                    </div>
+                    <div class="pontuacao">
+                        <span class="paw-small">🐾</span>
+                        <span id="pontos">0</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="barraCarga" class="barra-carga" style="width: 0%;"></div>
+            <canvas id="jogo" width="800" height="400"></canvas>
+            
+            <div class="dica">
+                <kbd>ESPAÇO</kbd> (segure para pular mais alto) ✦ 3 itens = 1 vida ✦ desvie dos arbustos!
+            </div>
+        </div>
+
+         </div> <!-- Fim do game-wrapper -->
+
+        <!-- Rodapé com direitos autorais e redes sociais (AGORA FORA DO JOGO) -->
+        <footer class="footer">
+            <div class="copyright">
+                <span class="paw-footer">🐾</span>
+                © 2026 Golden Jumps — Todos os direitos reservados para <strong>Luiza Tavares</strong> 
+                <span class="paw-footer">🐾</span>
+            </div>
+            <div class="social-links">
+                <a href="https://www.instagram.com/luizasmedeirost.arq?igsh=dTR1dnA0OGx5cDZ0" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="social-link instagram">
+                    <span class="social-icon">📷</span>
+                    <span>Instagram</span>
+                </a>
+                <a href="https://www.linkedin.com/in/luiza-silva-medeiros-tavares-b0456b244/" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="social-link linkedin">
+                    <span class="social-icon">💼</span>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://github.com/luizaatavares" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="social-link github">
+                    <span class="social-icon">🐙</span>
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </footer>
+    </div> <!-- Fim do site-container -->
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
